@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios Integrados</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1>Ejercicios Integrados</h1>
+
+  
+    <div class="section">
+        <h2>1. Tablero Kanban - Arrastrar Tareas</h2>
+        <div class="kanban-board">
+            <div class="column" id="todo">
+                <h3>Por Hacer</h3>
+                <div class="task" draggable="true">Tarea 1</div>
+                <div class="task" draggable="true">Tarea 2</div>
+            </div>
+            
+            <div class="column" id="progress">
+                <h3>En Progreso</h3>
+                <div class="task" draggable="true">Tarea 3</div>
+            </div>
+            
+            <div class="column" id="done">
+                <h3>Hecho</h3>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Validaciones con Expresiones Regulares</h2>
+        
+        <div>
+            <h3>Validar Teléfono</h3>
+            <input type="text" id="telefonoInput" placeholder="Ej: 123-456-7890">
+            <button onclick="validarTelefonoUI()">Validar</button>
+            <div id="telefonoResult" class="result"></div>
+        </div>
+        
+        <div>
+            <h3>Validar URL</h3>
+            <input type="text" id="urlInput" placeholder="Ej: https://www.ejemplo.com">
+            <button onclick="validarURLUI()">Validar</button>
+            <div id="urlResult" class="result"></div>
+        </div>
+        
+        <div>
+            <h3>Validar Contraseña</h3>
+            <input type="password" id="passwordInput" placeholder="Mín. 8 chars, 1 mayúscula, 1 número">
+            <button onclick="validarPasswordUI()">Validar</button>
+            <div id="passwordResult" class="result"></div>
+        </div>
+    </div>
+
+    
+    <div class="section">
+        <h2>3. Manejo de Fechas y Tiempo</h2>
+        
+        <div>
+            <h3>Fecha y Hora Actual</h3>
+            <button onclick="mostrarFechaHora()">Mostrar Fecha/Hora</button>
+            <div id="fechaHoraResult" class="result"></div>
+        </div>
+        
+        <div>
+            <h3>Días para Navidad</h3>
+            <button onclick="calcularNavidad()">Calcular</button>
+            <div id="navidadResult" class="result"></div>
+        </div>
+        
+        <div>
+            <h3>Fecha Futura</h3>
+            <input type="number" id="diasInput" placeholder="Número de días" value="5">
+            <button onclick="calcularFechaFutura()">Calcular Fecha</button>
+            <div id="fechaFuturaResult" class="result"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
